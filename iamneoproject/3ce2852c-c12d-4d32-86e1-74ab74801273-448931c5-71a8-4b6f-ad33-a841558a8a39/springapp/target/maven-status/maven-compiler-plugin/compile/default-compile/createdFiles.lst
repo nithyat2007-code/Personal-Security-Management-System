@@ -1,0 +1,9 @@
+com\examly\springapp\service\InterviewFeedbackService.class
+com\examly\springapp\service\UserService.class
+com\examly\springapp\service\JobApplicationServiceImpl.class
+com\examly\springapp\service\JobPositionServiceImpl.class
+com\examly\springapp\service\JobPositionService.class
+com\examly\springapp\service\InterviewFeedbackServiceImpl.class
+com\examly\springapp\service\UserServiceImpl.class
+com\examly\springapp\service\DepartmentServiceImpl.class
+com\examly\springapp\service\JobApplicationService.class
